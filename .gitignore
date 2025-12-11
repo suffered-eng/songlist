@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.db
+*.log
+.DS_Store
+网站二维码.png
+/tmp/
+*.zip
+ngrok
+
